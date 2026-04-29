@@ -1,0 +1,15 @@
+bond_types:
+  treasury: 国债
+  policy_bank_cdb: 国开债
+  policy_bank_exim: 口行债
+  policy_bank_adbc: 农发债
+curve_types:
+  treasury: 中债国债收益率曲线
+  cdb: 中债国开债收益率曲线
+  exim: 中债口行债收益率曲线
+  adbc: 中债农发债收益率曲线
+tenors: [1, 2, 3, 5, 7, 10, 20, 30]
+active_bond_rules:
+  use_latest_issue_by_tenor: true
+  min_turnover_amount: 100000000
+
